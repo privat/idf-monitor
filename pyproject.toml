@@ -1,0 +1,5 @@
+[project]
+name = "idf-monitor"
+dynamic = ["version"]
+dependencies = [ "esp-idf-monitor" ]
+scripts = { idf-monitor = "esp_idf_monitor.__main__:main" }
